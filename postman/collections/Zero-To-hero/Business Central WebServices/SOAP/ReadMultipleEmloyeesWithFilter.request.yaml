@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://bc26demo:7047/BC/WS/CRONUS%20International%20Ltd./Page/EmployeePage?wsdl
+url: http://bc26demo:7047/BC/WS/CRONUS%20International%20Ltd./Page/EmployeePage
 method: POST
 headers:
   - key: Content-Type
@@ -9,8 +9,6 @@ headers:
   - key: ""
     value: ""
     disabled: true
-queryParams:
-  wsdl: null
 body:
   type: xml
   content: "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r

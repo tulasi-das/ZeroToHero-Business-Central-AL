@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://bc26demo:7048/BC/api/Tulasidas/ZeroToHero/v2.0/Employees(21)
+url: http://bc26demo:7048/BC/api/Tulasidas/ZeroToHero/v2.0/companies(a4e0c470-aa58-f011-8fbd-6045bdc89aaf)/Employees(21)
 method: PUT
 headers:
   If-Match: W/"JzIwOzE3MjEzOTI3NDg4NzY2ODc3NTE4MTswMDsn"

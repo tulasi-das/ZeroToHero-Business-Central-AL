@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://bc26demo:7048/BC/api/Tulasidas/ZeroToHero/v2.0/Employees(20)
+url: http://bc26demo:7048/BC/api/Tulasidas/ZeroToHero/v2.0/companies(a4e0c470-aa58-f011-8fbd-6045bdc89aaf)/Employees(20)
 method: DELETE
 body:
   type: json

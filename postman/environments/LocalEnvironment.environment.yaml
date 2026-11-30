@@ -5,6 +5,6 @@ values:
   - key: port
     value: ''
   - key: username
-    value: ''
+    secret: true
   - key: password
-    value: ''
+    secret: true
