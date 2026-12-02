@@ -32,7 +32,56 @@ page 50112 EmployeeRegistrationsList
             }
         }
     }
-
+    actions
+    {
+        area(Processing)
+        {
+            action(UploadEmployeeFile)
+            {
+                ApplicationArea = All;
+                Caption = 'Upload Employee File';
+                trigger OnAction()
+                var
+                    EmployeeOperations: Codeunit EmployeeFileOperatoins;
+                begin
+                    EmployeeOperations.UploadEmployeeFile(Rec.EmployeeRegistrationNumber);
+                end;
+            }
+            action(DownloadEmployeeFile)
+            {
+                ApplicationArea = All;
+                Caption = 'Download Employee File';
+                trigger OnAction()
+                var
+                    EmployeeOperations: Codeunit EmployeeFileOperatoins;
+                begin
+                    EmployeeOperations.DownloadEmployeeFile(Rec.EmployeeRegistrationNumber);
+                end;
+            }
+            action(ViewEmployeeFile)
+            {
+                ApplicationArea = All;
+                Caption = 'View Employee File';
+                trigger OnAction()
+                var
+                    EmployeeOperations: Codeunit EmployeeFileOperatoins;
+                begin
+                    EmployeeOperations.ViewFile(Rec.EmployeeRegistrationNumber);
+                end;
+            }
+            action(DownloadEmployeeInfo)
+            {
+                ApplicationArea = All;
+                Caption = 'Download Employee Info';
+                trigger OnAction()
+                var
+                    EmployeeOperations: Codeunit EmployeeFileOperatoins;
+                begin
+                    EmployeeOperations.DownloadEmployeeInfo(Rec);
+                end;
+            }
+        }
+    }
     var
         myInt: Integer;
 }

@@ -37,6 +37,11 @@ table 50105 EmployeeRegistrations
             CalcFormula = count(EmployeeRegistrations);
             Caption = 'Employee Registration Count';
         }
+        field(8; EmployeeFile; Blob)
+        {
+            DataClassification = ToBeClassified;
+            Caption = 'Employee File';
+        }
     }
 
     keys
