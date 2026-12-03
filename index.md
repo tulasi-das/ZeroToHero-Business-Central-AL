@@ -204,6 +204,21 @@ If this course is helping you, please consider subscribing to support more free 
 <iframe width="100%" height="480" src="https://www.youtube-nocookie.com/embed/hHO_S3DC2vQ" title="Class 39" frameborder="0" allowfullscreen></iframe>
 </details>
 
+<details>
+<summary><a href="https://youtu.be/HmGqVFUJU_0">40. The only video you need to learn API methods (GET, POST, PUT, PATCH, DELETE)</a></summary>
+<iframe width="100%" height="480" src="https://www.youtube-nocookie.com/embed/HmGqVFUJU_0" title="Class 40" frameborder="0" allowfullscreen></iframe>
+</details>
+
+<details>
+<summary><a href="https://youtu.be/4V-6VORktGI">41. Masterclass: Consuming Web Services in Business central🚀🤯</a></summary>
+<iframe width="100%" height="480" src="https://www.youtube-nocookie.com/embed/4V-6VORktGI" title="Class 41" frameborder="0" allowfullscreen></iframe>
+</details>
+
+<details>
+<summary><a href="https://youtu.be/WCnvjx1CBMw">42. Masterclass: Data Management in Business Central (BLOB, TempBlob, Streaming, InStream, OutStream) 🚀🤯</a></summary>
+<iframe width="100%" height="480" src="https://www.youtube-nocookie.com/embed/WCnvjx1CBMw" title="Class 42" frameborder="0" allowfullscreen></iframe>
+</details>
+
 </details>
 
 <details markdown="1">
