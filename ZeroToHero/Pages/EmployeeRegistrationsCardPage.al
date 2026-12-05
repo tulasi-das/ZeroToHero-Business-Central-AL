@@ -36,6 +36,16 @@ page 50114 EmployeeRegistrationsCardPage
                     ApplicationArea = All;
                     Caption = 'Age';
                 }
+                field(Address; Rec.Address)
+                {
+                    ApplicationArea = All;
+                    Caption = 'Address';
+                }
+                field(TimeOfTheday; Rec.TimeOfTheday)
+                {
+                    ApplicationArea = All;
+                    Caption = 'Time Of The Day';
+                }
             }
             part(EmployeeRegistrationLines; EmployeeRegistrationLines)
             {

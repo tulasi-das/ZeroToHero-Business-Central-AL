@@ -1,0 +1,4 @@
+interface SendGoodAfternoon
+{
+    procedure GreetGoodAfternoon();
+}

@@ -37,6 +37,16 @@ table 50105 EmployeeRegistrations
             CalcFormula = count(EmployeeRegistrations);
             Caption = 'Employee Registration Count';
         }
+        field(8; Address; Enum EmployeeAddress)
+        {
+            Caption = 'Address';
+            DataClassification = ToBeClassified;
+        }
+        field(9; TimeOfTheday; Integer)
+        {
+            Caption = 'Time Of The Day';
+            DataClassification = ToBeClassified;
+        }
     }
 
     keys
